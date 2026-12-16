@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
 <style>text{font-family:Arial,sans-serif;fill:#222} .grid{stroke:#ddd;stroke-width:1} .axis{stroke:#222;stroke-width:2}</style>
-<text x="400.0" y="30" text-anchor="middle" font-size="18">Nether structures for seed 7221215044727776136</text>
+<text x="400.0" y="30" text-anchor="middle" font-size="18">Nether structures for seed 787699202325860494</text>
 <rect class="grid" x="231.7" y="446.7" width="73.3" height="73.3" fill="#f4f4f4"/>
 <rect class="grid" x="231.7" y="373.3" width="73.3" height="73.3" fill="#fff"/>
 <rect class="grid" x="231.7" y="300.0" width="73.3" height="73.3" fill="#f4f4f4"/>
@@ -48,27 +48,28 @@
 <line class="axis" x1="231.66666666666666" y1="80.0" x2="231.66666666666666" y2="520.0"/>
 <text x="415.0" y="582" text-anchor="middle">X coordinate</text>
 <text x="20" y="300.0" text-anchor="middle" transform="rotate(-90 20 300.0)">Z coordinate</text>
-<circle cx="275.1" cy="332.6" r="6" fill="#d97706"><title>BASTION (-608, -192)</title></circle>
-<circle cx="288.7" cy="270.1" r="6" fill="#d97706"><title>BASTION (-528, 176)</title></circle>
-<circle cx="288.7" cy="226.7" r="6" fill="#d97706"><title>BASTION (-528, 432)</title></circle>
-<circle cx="291.4" cy="139.8" r="6" fill="#d97706"><title>BASTION (-512, 944)</title></circle>
-<circle cx="351.2" cy="275.6" r="6" fill="#d97706"><title>BASTION (-160, 144)</title></circle>
-<circle cx="489.7" cy="460.2" r="6" fill="#d97706"><title>BASTION (656, -944)</title></circle>
-<circle cx="462.5" cy="294.6" r="6" fill="#d97706"><title>BASTION (496, 32)</title></circle>
-<circle cx="495.1" cy="180.5" r="6" fill="#d97706"><title>BASTION (688, 704)</title></circle>
-<circle cx="544.0" cy="395.1" r="6" fill="#d97706"><title>BASTION (976, -560)</title></circle>
+<circle cx="253.4" cy="397.8" r="6" fill="#d97706"><title>BASTION (-736, -576)</title></circle>
+<circle cx="253.4" cy="348.9" r="6" fill="#d97706"><title>BASTION (-736, -288)</title></circle>
+<circle cx="242.5" cy="283.7" r="6" fill="#d97706"><title>BASTION (-800, 96)</title></circle>
+<circle cx="272.4" cy="137.0" r="6" fill="#d97706"><title>BASTION (-624, 960)</title></circle>
+<circle cx="315.9" cy="185.9" r="6" fill="#d97706"><title>BASTION (-368, 672)</title></circle>
+<circle cx="351.2" cy="137.0" r="6" fill="#d97706"><title>BASTION (-160, 960)</title></circle>
+<circle cx="391.9" cy="367.9" r="6" fill="#d97706"><title>BASTION (80, -400)</title></circle>
+<circle cx="438.1" cy="294.6" r="6" fill="#d97706"><title>BASTION (352, 32)</title></circle>
+<circle cx="391.9" cy="199.5" r="6" fill="#d97706"><title>BASTION (80, 592)</title></circle>
+<circle cx="378.3" cy="153.3" r="6" fill="#d97706"><title>BASTION (0, 864)</title></circle>
+<circle cx="484.3" cy="324.4" r="6" fill="#d97706"><title>BASTION (624, -144)</title></circle>
+<circle cx="546.7" cy="386.9" r="6" fill="#d97706"><title>BASTION (992, -512)</title></circle>
 <circle cx="90" cy="52" r="6" fill="#d97706"/>
-<text x="102" y="56" font-size="13">BASTION (9)</text>
-<circle cx="239.8" cy="395.1" r="6" fill="#7c3aed"><title>FORTRESS (-816, -560)</title></circle>
-<circle cx="348.5" cy="446.7" r="6" fill="#7c3aed"><title>FORTRESS (-176, -864)</title></circle>
-<circle cx="310.4" cy="338.0" r="6" fill="#7c3aed"><title>FORTRESS (-400, -224)</title></circle>
-<circle cx="343.0" cy="188.6" r="6" fill="#7c3aed"><title>FORTRESS (-208, 656)</title></circle>
-<circle cx="427.2" cy="400.5" r="6" fill="#7c3aed"><title>FORTRESS (288, -592)</title></circle>
-<circle cx="381.0" cy="365.2" r="6" fill="#7c3aed"><title>FORTRESS (16, -384)</title></circle>
-<circle cx="408.2" cy="297.3" r="6" fill="#7c3aed"><title>FORTRESS (176, 16)</title></circle>
-<circle cx="481.5" cy="427.7" r="6" fill="#7c3aed"><title>FORTRESS (608, -752)</title></circle>
-<circle cx="459.8" cy="321.7" r="6" fill="#7c3aed"><title>FORTRESS (480, -128)</title></circle>
-<circle cx="527.7" cy="226.7" r="6" fill="#7c3aed"><title>FORTRESS (880, 432)</title></circle>
+<text x="102" y="56" font-size="13">BASTION (12)</text>
+<circle cx="277.8" cy="460.2" r="6" fill="#7c3aed"><title>FORTRESS (-592, -944)</title></circle>
+<circle cx="362.0" cy="386.9" r="6" fill="#7c3aed"><title>FORTRESS (-96, -512)</title></circle>
+<circle cx="340.3" cy="357.0" r="6" fill="#7c3aed"><title>FORTRESS (-224, -336)</title></circle>
+<circle cx="383.8" cy="465.7" r="6" fill="#7c3aed"><title>FORTRESS (32, -976)</title></circle>
+<circle cx="435.4" cy="422.2" r="6" fill="#7c3aed"><title>FORTRESS (336, -720)</title></circle>
+<circle cx="470.7" cy="253.8" r="6" fill="#7c3aed"><title>FORTRESS (544, 272)</title></circle>
+<circle cx="476.1" cy="166.9" r="6" fill="#7c3aed"><title>FORTRESS (576, 784)</title></circle>
+<circle cx="527.7" cy="210.4" r="6" fill="#7c3aed"><title>FORTRESS (880, 528)</title></circle>
 <circle cx="240" cy="52" r="6" fill="#7c3aed"/>
-<text x="252" y="56" font-size="13">FORTRESS (10)</text>
+<text x="252" y="56" font-size="13">FORTRESS (8)</text>
 </svg>

@@ -7,7 +7,7 @@
 #include <inttypes.h>
 #include <math.h>
 
-#define NUM_SEEDS 1000
+#define NUM_SEEDS 100000
 #define NETHER_RANGE 1000
 
 // Reproducible 64-bit pseudorandom number generator
