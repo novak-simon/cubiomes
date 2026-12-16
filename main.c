@@ -54,8 +54,8 @@ int main()
 
         Pos spawn = getSpawn(&g);
 
-        fprintf(file, "%" PRIu64 ",SPAWN,%d,%d\n",
-                seed, spawn.x, spawn.z);
+        fprintf(file, "%" PRId64 ",SPAWN,%d,%d\n",
+                (int64_t)seed, spawn.x, spawn.z);
 
         // First three strongholds
         StrongholdIter sh;
@@ -66,8 +66,8 @@ int main()
             if (nextStronghold(&sh, &g) <= 0)
                 break;
 
-            fprintf(file, "%" PRIu64 ",STRONGHOLD_%d,%d,%d\n",
-                    seed, i + 1, sh.pos.x, sh.pos.z);
+            fprintf(file, "%" PRId64 ",STRONGHOLD_%d,%d,%d\n",
+                    (int64_t)seed, i + 1, sh.pos.x, sh.pos.z);
         }
 
         // -------------------------------
@@ -106,8 +106,8 @@ int main()
                         structureTypes[t], &g, pos.x, pos.z, 0))
                         continue;
 
-                    fprintf(file, "%" PRIu64 ",%s,%d,%d\n",
-                            seed, structureNames[t], pos.x, pos.z);
+                    fprintf(file, "%" PRId64 ",%s,%d,%d\n",
+                            (int64_t)seed, structureNames[t], pos.x, pos.z);
                 }
             }
         }
