@@ -14,8 +14,7 @@ from typing import Optional
 
 _MASK48 = (1 << 48) - 1
 _MASK64 = (1 << 64) - 1
-_MULTIPLIER = 0x5DEECE66D
-_ADDEND = 0xB
+C = 25214903917
 
 
 def _i32(value: int) -> int:
@@ -58,10 +57,10 @@ class JavaRandom:
     """The 48-bit java.util.Random generator used by stronghold placement."""
 
     def __init__(self, seed: int):
-        self.seed = (seed ^ _MULTIPLIER) & _MASK48
+        self.seed = (seed ^ C) & _MASK48
 
     def next(self, bits: int) -> int:
-        self.seed = (self.seed * _MULTIPLIER + _ADDEND) & _MASK48
+        self.seed = (self.seed * C + 11) & _MASK48
         return self.seed >> (48 - bits)
 
     def next_int(self, bound: int) -> int:
@@ -653,7 +652,7 @@ class StrongholdIterator:
 def init_first_stronghold(seed: int) -> tuple[StrongholdIterator, tuple[int, int]]:
     rng = JavaRandom(seed)
     angle = 2.0 * math.pi * rng.next_double()
-    distance = 4.0 * 32.0 + (rng.next_double() - 0.5) * 32.0 * 2.5
+    distance = 128 + (rng.next_double() - 0.5) * 80
     approximate = (
         _round_away(math.cos(angle) * distance) * 16 + 8,
         _round_away(math.sin(angle) * distance) * 16 + 8,
