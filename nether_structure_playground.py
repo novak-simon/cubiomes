@@ -14,11 +14,11 @@ def get_local_seed(seed, rx, rz):
     local_seed = (C^const) & ((1 << 48) - 1)
     return local_seed
 
-def find_coords(local_seed, i, j):
+def find_coords(local_seed):
     x_seed = (local_seed * C + 11) & ((1 << 48) - 1)
     z_seed = (x_seed * C + 11) & ((1 << 48) - 1)
     x = rx*27+(x_seed//(2**17)) % 23
     z = rz*27+(z_seed//(2**17)) % 23
     return x*16, z*16
 
-print(find_coords(get_local_seed(seed, rx, rz), 1, 1))
+print(find_coords(get_local_seed(seed, rx, rz)))
