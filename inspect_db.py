@@ -3,6 +3,9 @@ from html import escape
 from pathlib import Path
 import sqlite3
 
+import matplotlib.pyplot as plt
+import numpy as np
+
 
 def save_nether_graph(seed, structures):
     width, height = 800, 600
@@ -81,6 +84,89 @@ def save_nether_graph(seed, structures):
     print(f"\nNether structure graph saved to {output.resolve()}")
 
 
+def save_seed_position_graph(connection, output_path="nether_seed_positions.png"):
+    region_size = 432
+    bounds = (-region_size, region_size)
+    seed_values = sorted(
+        (row[0] for row in connection.execute("SELECT seed FROM seeds")),
+        key=int,
+    )
+    if not seed_values:
+        raise ValueError("No seeds found in the database.")
+
+    coordinates = [
+        tuple(row)
+        for row in connection.execute("""
+            SELECT DISTINCT x, z
+            FROM structures
+            WHERE type IN ('BASTION', 'FORTRESS')
+                AND x >= ? AND x < ? AND z >= ? AND z < ?
+            ORDER BY z, x
+        """, (*bounds, *bounds))
+    ]
+    if not coordinates:
+        raise ValueError("No Nether structure positions found in the four regions around the origin.")
+
+    seed_rows = {seed: index for index, seed in enumerate(seed_values)}
+    coordinate_columns = {
+        coordinate: index for index, coordinate in enumerate(coordinates)
+    }
+    colors = {"BASTION": "#d97706", "FORTRESS": "#7c3aed"}
+    points = {structure_type: ([], []) for structure_type in colors}
+
+    for seed, structure_type, x, z in connection.execute("""
+        SELECT seed, type, x, z
+        FROM structures
+        WHERE type IN ('BASTION', 'FORTRESS')
+            AND x >= ? AND x < ? AND z >= ? AND z < ?
+    """, (*bounds, *bounds)):
+        x_values, y_values = points[structure_type]
+        x_values.append(coordinate_columns[(x, z)])
+        y_values.append(seed_rows[seed])
+
+    fig, ax = plt.subplots(figsize=(18, 10))
+    for structure_type, color in colors.items():
+        x_values, y_values = points[structure_type]
+        ax.scatter(
+            x_values,
+            y_values,
+            s=2,
+            alpha=0.4,
+            color=color,
+            label=f"{structure_type} ({len(x_values):,})",
+        )
+
+    x_ticks = np.linspace(
+        0, len(coordinates) - 1, min(11, len(coordinates)), dtype=int
+    )
+    y_ticks = np.linspace(
+        0, len(seed_values) - 1, min(9, len(seed_values)), dtype=int
+    )
+    ax.set_xticks(x_ticks)
+    ax.set_xticklabels(
+        [f"({coordinates[index][0]}, {coordinates[index][1]})" for index in x_ticks],
+        rotation=45,
+        ha="right",
+    )
+    ax.set_yticks(y_ticks)
+    ax.set_yticklabels([seed_values[index] for index in y_ticks])
+    ax.invert_yaxis()
+    ax.set(
+        title="Viable Nether structure positions in the four regions around (0, 0)",
+        xlabel="Possible coordinates (x, z), ordered by z then x",
+        ylabel="Seed (numeric order)",
+    )
+    ax.grid(True, alpha=0.2)
+    ax.legend(markerscale=4)
+    fig.tight_layout()
+
+    output = Path(output_path)
+    fig.savefig(output, dpi=200)
+    plt.close(fig)
+    print(f"\nSeed-to-position graph saved to {output.resolve()}")
+    return output
+
+
 connection = sqlite3.connect("worldgen.db")
 
 print("Structure counts:")
@@ -124,4 +210,5 @@ if nether_structures:
 else:
     print("No Nether structures found for this seed; graph not created.")
 
+save_seed_position_graph(connection)
 connection.close()
