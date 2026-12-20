@@ -1,78 +1,73 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
 <style>text{font-family:Arial,sans-serif;fill:#222} .grid{stroke:#ddd;stroke-width:1} .axis{stroke:#222;stroke-width:2}</style>
-<text x="400.0" y="30" text-anchor="middle" font-size="18">Nether structures for seed 2491447441890037498</text>
-<rect class="grid" x="151.0" y="432.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="151.0" y="344.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="151.0" y="256.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="151.0" y="168.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="151.0" y="80.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="239.0" y="432.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="239.0" y="344.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="239.0" y="256.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="239.0" y="168.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="239.0" y="80.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="327.0" y="432.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="327.0" y="344.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="327.0" y="256.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="327.0" y="168.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="327.0" y="80.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="415.0" y="432.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="415.0" y="344.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="415.0" y="256.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="415.0" y="168.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="415.0" y="80.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="503.0" y="432.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="503.0" y="344.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="503.0" y="256.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="503.0" y="168.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="503.0" y="80.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="591.0" y="432.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="591.0" y="344.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="591.0" y="256.0" width="88.0" height="88.0" fill="#fff"/>
-<rect class="grid" x="591.0" y="168.0" width="88.0" height="88.0" fill="#f4f4f4"/>
-<rect class="grid" x="591.0" y="80.0" width="88.0" height="88.0" fill="#fff"/>
-<text x="151.0" y="542.0" text-anchor="middle" font-size="12">-1296</text>
-<text x="239.0" y="542.0" text-anchor="middle" font-size="12">-864</text>
-<text x="327.0" y="542.0" text-anchor="middle" font-size="12">-432</text>
-<text x="415.0" y="542.0" text-anchor="middle" font-size="12">0</text>
-<text x="503.0" y="542.0" text-anchor="middle" font-size="12">432</text>
-<text x="591.0" y="542.0" text-anchor="middle" font-size="12">864</text>
-<text x="679.0" y="542.0" text-anchor="middle" font-size="12">1296</text>
-<text x="141.0" y="524.0" text-anchor="end" font-size="12">-864</text>
-<text x="141.0" y="436.0" text-anchor="end" font-size="12">-432</text>
-<text x="141.0" y="348.0" text-anchor="end" font-size="12">0</text>
-<text x="141.0" y="260.0" text-anchor="end" font-size="12">432</text>
-<text x="141.0" y="172.0" text-anchor="end" font-size="12">864</text>
-<text x="141.0" y="84.0" text-anchor="end" font-size="12">1296</text>
-<line class="axis" x1="151.0" y1="520.0" x2="679.0" y2="520.0"/>
-<line class="axis" x1="151.0" y1="80.0" x2="151.0" y2="520.0"/>
+<text x="400.0" y="30" text-anchor="middle" font-size="18">Nether structures for seed -6868482820987439032</text>
+<rect class="grid" x="231.7" y="446.7" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="231.7" y="373.3" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="231.7" y="300.0" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="231.7" y="226.7" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="231.7" y="153.3" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="231.7" y="80.0" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="305.0" y="446.7" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="305.0" y="373.3" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="305.0" y="300.0" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="305.0" y="226.7" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="305.0" y="153.3" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="305.0" y="80.0" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="378.3" y="446.7" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="378.3" y="373.3" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="378.3" y="300.0" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="378.3" y="226.7" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="378.3" y="153.3" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="378.3" y="80.0" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="451.7" y="446.7" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="451.7" y="373.3" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="451.7" y="300.0" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="451.7" y="226.7" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="451.7" y="153.3" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="451.7" y="80.0" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="525.0" y="446.7" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="525.0" y="373.3" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="525.0" y="300.0" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="525.0" y="226.7" width="73.3" height="73.3" fill="#f4f4f4"/>
+<rect class="grid" x="525.0" y="153.3" width="73.3" height="73.3" fill="#fff"/>
+<rect class="grid" x="525.0" y="80.0" width="73.3" height="73.3" fill="#f4f4f4"/>
+<text x="231.7" y="542.0" text-anchor="middle" font-size="12">-1296</text>
+<text x="305.0" y="542.0" text-anchor="middle" font-size="12">-864</text>
+<text x="378.3" y="542.0" text-anchor="middle" font-size="12">-432</text>
+<text x="451.7" y="542.0" text-anchor="middle" font-size="12">0</text>
+<text x="525.0" y="542.0" text-anchor="middle" font-size="12">432</text>
+<text x="598.3" y="542.0" text-anchor="middle" font-size="12">864</text>
+<text x="221.7" y="524.0" text-anchor="end" font-size="12">-1296</text>
+<text x="221.7" y="450.7" text-anchor="end" font-size="12">-864</text>
+<text x="221.7" y="377.3" text-anchor="end" font-size="12">-432</text>
+<text x="221.7" y="304.0" text-anchor="end" font-size="12">0</text>
+<text x="221.7" y="230.7" text-anchor="end" font-size="12">432</text>
+<text x="221.7" y="157.3" text-anchor="end" font-size="12">864</text>
+<text x="221.7" y="84.0" text-anchor="end" font-size="12">1296</text>
+<line class="axis" x1="231.66666666666666" y1="520.0" x2="598.3333333333334" y2="520.0"/>
+<line class="axis" x1="231.66666666666666" y1="80.0" x2="231.66666666666666" y2="520.0"/>
 <text x="415.0" y="582" text-anchor="middle">X coordinate</text>
 <text x="20" y="300.0" text-anchor="middle" transform="rotate(-90 20 300.0)">Z coordinate</text>
-<circle cx="212.9" cy="432.0" r="6" fill="#d97706"><title>BASTION (-992, -432)</title></circle>
-<circle cx="219.4" cy="249.5" r="6" fill="#d97706"><title>BASTION (-960, 464)</title></circle>
-<circle cx="310.7" cy="334.2" r="6" fill="#d97706"><title>BASTION (-512, 48)</title></circle>
-<circle cx="258.6" cy="184.3" r="6" fill="#d97706"><title>BASTION (-768, 784)</title></circle>
-<circle cx="330.3" cy="324.4" r="6" fill="#d97706"><title>BASTION (-416, 96)</title></circle>
-<circle cx="395.4" cy="210.4" r="6" fill="#d97706"><title>BASTION (-96, 656)</title></circle>
-<circle cx="353.1" cy="151.7" r="6" fill="#d97706"><title>BASTION (-304, 944)</title></circle>
-<circle cx="431.3" cy="497.2" r="6" fill="#d97706"><title>BASTION (80, -752)</title></circle>
-<circle cx="486.7" cy="376.6" r="6" fill="#d97706"><title>BASTION (352, -160)</title></circle>
-<circle cx="473.7" cy="317.9" r="6" fill="#d97706"><title>BASTION (288, 128)</title></circle>
-<circle cx="470.4" cy="233.2" r="6" fill="#d97706"><title>BASTION (272, 544)</title></circle>
-<circle cx="545.4" cy="490.7" r="6" fill="#d97706"><title>BASTION (640, -720)</title></circle>
-<circle cx="503.0" cy="415.7" r="6" fill="#d97706"><title>BASTION (432, -352)</title></circle>
-<circle cx="509.5" cy="278.8" r="6" fill="#d97706"><title>BASTION (464, 320)</title></circle>
-<circle cx="561.7" cy="256.0" r="6" fill="#d97706"><title>BASTION (720, 432)</title></circle>
-<circle cx="610.6" cy="298.4" r="6" fill="#d97706"><title>BASTION (960, 224)</title></circle>
-<circle cx="600.8" cy="213.6" r="6" fill="#d97706"><title>BASTION (912, 640)</title></circle>
+<circle cx="288.7" cy="346.2" r="6" fill="#d97706"><title>BASTION (-960, -272)</title></circle>
+<circle cx="288.7" cy="213.1" r="6" fill="#d97706"><title>BASTION (-960, 512)</title></circle>
+<circle cx="353.9" cy="468.4" r="6" fill="#d97706"><title>BASTION (-576, -992)</title></circle>
+<circle cx="305.0" cy="313.6" r="6" fill="#d97706"><title>BASTION (-864, -80)</title></circle>
+<circle cx="353.9" cy="221.2" r="6" fill="#d97706"><title>BASTION (-576, 464)</title></circle>
+<circle cx="364.8" cy="147.9" r="6" fill="#d97706"><title>BASTION (-512, 896)</title></circle>
+<circle cx="391.9" cy="465.7" r="6" fill="#d97706"><title>BASTION (-352, -976)</title></circle>
+<circle cx="410.9" cy="424.9" r="6" fill="#d97706"><title>BASTION (-240, -736)</title></circle>
+<circle cx="408.2" cy="365.2" r="6" fill="#d97706"><title>BASTION (-256, -384)</title></circle>
+<circle cx="503.3" cy="297.3" r="6" fill="#d97706"><title>BASTION (304, 16)</title></circle>
+<circle cx="546.7" cy="251.1" r="6" fill="#d97706"><title>BASTION (560, 288)</title></circle>
 <circle cx="90" cy="52" r="6" fill="#d97706"/>
-<text x="102" y="56" font-size="13">BASTION (17)</text>
-<circle cx="216.2" cy="164.7" r="6" fill="#7c3aed"><title>FORTRESS (-976, 880)</title></circle>
-<circle cx="291.1" cy="507.0" r="6" fill="#7c3aed"><title>FORTRESS (-608, -800)</title></circle>
-<circle cx="271.6" cy="360.3" r="6" fill="#7c3aed"><title>FORTRESS (-704, -80)</title></circle>
-<circle cx="346.6" cy="471.1" r="6" fill="#7c3aed"><title>FORTRESS (-336, -624)</title></circle>
-<circle cx="366.1" cy="409.2" r="6" fill="#7c3aed"><title>FORTRESS (-240, -320)</title></circle>
-<circle cx="613.8" cy="360.3" r="6" fill="#7c3aed"><title>FORTRESS (976, -80)</title></circle>
+<text x="102" y="56" font-size="13">BASTION (11)</text>
+<circle cx="310.4" cy="289.1" r="6" fill="#7c3aed"><title>FORTRESS (-832, 64)</title></circle>
+<circle cx="429.9" cy="137.0" r="6" fill="#7c3aed"><title>FORTRESS (-128, 960)</title></circle>
+<circle cx="481.5" cy="389.6" r="6" fill="#7c3aed"><title>FORTRESS (176, -528)</title></circle>
+<circle cx="492.4" cy="365.2" r="6" fill="#7c3aed"><title>FORTRESS (240, -384)</title></circle>
+<circle cx="454.4" cy="177.8" r="6" fill="#7c3aed"><title>FORTRESS (16, 720)</title></circle>
+<circle cx="527.7" cy="348.9" r="6" fill="#7c3aed"><title>FORTRESS (448, -288)</title></circle>
+<circle cx="538.6" cy="169.6" r="6" fill="#7c3aed"><title>FORTRESS (512, 768)</title></circle>
 <circle cx="240" cy="52" r="6" fill="#7c3aed"/>
-<text x="252" y="56" font-size="13">FORTRESS (6)</text>
+<text x="252" y="56" font-size="13">FORTRESS (7)</text>
 </svg>

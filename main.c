@@ -8,7 +8,7 @@
 #include <math.h>
 #include <string.h>
 
-#define NUM_SEEDS 100000
+#define NUM_SEEDS 1000000
 #define NETHER_RANGE 1000
 #define STRONGHOLD_CANDIDATES 19
 
