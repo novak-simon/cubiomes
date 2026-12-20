@@ -1,42 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
 <style>text{font-family:Arial,sans-serif;fill:#222}.grid{stroke:#ddd;stroke-width:1}.axis{stroke:#555;stroke-width:1}</style>
-<text x="450.0" y="28" text-anchor="middle" font-size="18">First-ring strongholds for matching seeds</text>
-<text x="450.0" y="52" text-anchor="middle" font-size="12">Sample seed -1597541488499075776; bastion (-272, -144); fortress (-256, 272)</text>
+<text x="450.0" y="28" text-anchor="middle" font-size="18">Biome-checked first-ring strongholds for matching seeds</text>
+<text x="450.0" y="52" text-anchor="middle" font-size="12">Sample seed -1898003103193230183; bastion (176, 160); fortress (112, 432)</text>
 <line class="grid" x1="90.0" y1="100" x2="90.0" y2="580"/>
-<text x="90.0" y="600" text-anchor="middle" font-size="11">-4142</text>
+<text x="90.0" y="600" text-anchor="middle" font-size="11">-3644</text>
 <line class="grid" x1="90" y1="580.0" x2="860" y2="580.0"/>
-<text x="80" y="584.0" text-anchor="end" font-size="11">-2650</text>
+<text x="80" y="584.0" text-anchor="end" font-size="11">-2308</text>
 <line class="grid" x1="244.0" y1="100" x2="244.0" y2="580"/>
-<text x="244.0" y="600" text-anchor="middle" font-size="11">-2439</text>
+<text x="244.0" y="600" text-anchor="middle" font-size="11">-2191</text>
 <line class="grid" x1="90" y1="484.0" x2="860" y2="484.0"/>
-<text x="80" y="488.0" text-anchor="end" font-size="11">-1588</text>
+<text x="80" y="488.0" text-anchor="end" font-size="11">-1403</text>
 <line class="grid" x1="398.0" y1="100" x2="398.0" y2="580"/>
-<text x="398.0" y="600" text-anchor="middle" font-size="11">-736</text>
+<text x="398.0" y="600" text-anchor="middle" font-size="11">-738</text>
 <line class="grid" x1="90" y1="388.0" x2="860" y2="388.0"/>
-<text x="80" y="392.0" text-anchor="end" font-size="11">-527</text>
+<text x="80" y="392.0" text-anchor="end" font-size="11">-497</text>
 <line class="grid" x1="552.0" y1="100" x2="552.0" y2="580"/>
-<text x="552.0" y="600" text-anchor="middle" font-size="11">968</text>
+<text x="552.0" y="600" text-anchor="middle" font-size="11">714</text>
 <line class="grid" x1="90" y1="292.0" x2="860" y2="292.0"/>
-<text x="80" y="296.0" text-anchor="end" font-size="11">535</text>
+<text x="80" y="296.0" text-anchor="end" font-size="11">409</text>
 <line class="grid" x1="706.0" y1="100" x2="706.0" y2="580"/>
-<text x="706.0" y="600" text-anchor="middle" font-size="11">2671</text>
+<text x="706.0" y="600" text-anchor="middle" font-size="11">2167</text>
 <line class="grid" x1="90" y1="196.0" x2="860" y2="196.0"/>
-<text x="80" y="200.0" text-anchor="end" font-size="11">1596</text>
+<text x="80" y="200.0" text-anchor="end" font-size="11">1315</text>
 <line class="grid" x1="860.0" y1="100" x2="860.0" y2="580"/>
-<text x="860.0" y="600" text-anchor="middle" font-size="11">4374</text>
+<text x="860.0" y="600" text-anchor="middle" font-size="11">3620</text>
 <line class="grid" x1="90" y1="100.0" x2="860" y2="100.0"/>
-<text x="80" y="104.0" text-anchor="end" font-size="11">2658</text>
+<text x="80" y="104.0" text-anchor="end" font-size="11">2220</text>
 <line class="axis" x1="90" y1="580" x2="860" y2="580"/>
 <line class="axis" x1="90" y1="100" x2="90" y2="580"/>
 <text x="475.0" y="632" text-anchor="middle">X coordinate</text>
 <text x="20" y="340.0" text-anchor="middle" transform="rotate(-90 20 340.0)">Z coordinate</text>
-<circle cx="90" cy="76" r="6" fill="#2563eb"/><text x="102" y="80" font-size="12">STRONGHOLD_1 (2 seeds, 2 locations)</text>
-<circle cx="341.9" cy="438.4" r="6" fill="#2563eb" stroke="#fff" stroke-width="1"><title>STRONGHOLD_1 (-1356, -1084); matching seeds: -1597541488499075776</title></circle>
-<circle cx="317.3" cy="156.3" r="6" fill="#2563eb" stroke="#fff" stroke-width="1"><title>STRONGHOLD_1 (-1628, 2036); matching seeds: -8784976218946149616</title></circle>
-<circle cx="325" cy="76" r="6" fill="#d97706"/><text x="337" y="80" font-size="12">STRONGHOLD_2 (2 seeds, 2 locations)</text>
-<circle cx="632.7" cy="406.6" r="6" fill="#d97706" stroke="#fff" stroke-width="1"><title>STRONGHOLD_2 (1860, -732); matching seeds: -1597541488499075776</title></circle>
-<circle cx="398.3" cy="546.9" r="6" fill="#d97706" stroke="#fff" stroke-width="1"><title>STRONGHOLD_2 (-732, -2284); matching seeds: -8784976218946149616</title></circle>
-<circle cx="560" cy="76" r="6" fill="#16a34a"/><text x="572" y="80" font-size="12">STRONGHOLD_3 (2 seeds, 2 locations)</text>
-<circle cx="427.3" cy="133.1" r="6" fill="#16a34a" stroke="#fff" stroke-width="1"><title>STRONGHOLD_3 (-412, 2292); matching seeds: -1597541488499075776</title></circle>
-<circle cx="618.2" cy="314.0" r="6" fill="#16a34a" stroke="#fff" stroke-width="1"><title>STRONGHOLD_3 (1700, 292); matching seeds: -8784976218946149616</title></circle>
+<circle cx="90" cy="76" r="6" fill="#2563eb"/><text x="102" y="80" font-size="12">STRONGHOLD_1 (3 seeds, 3 locations)</text>
+<circle cx="656.5" cy="223.0" r="6" fill="#2563eb" stroke="#fff" stroke-width="1"><title>STRONGHOLD_1 (1700, 1060); matching seeds: -1898003103193230183</title></circle>
+<circle cx="536.1" cy="177.2" r="6" fill="#2563eb" stroke="#fff" stroke-width="1"><title>STRONGHOLD_1 (564, 1492); matching seeds: -6733228792893072044</title></circle>
+<circle cx="327.5" cy="133.1" r="6" fill="#2563eb" stroke="#fff" stroke-width="1"><title>STRONGHOLD_1 (-1404, 1908); matching seeds: 3520847535383755537</title></circle>
+<circle cx="325" cy="76" r="6" fill="#d97706"/><text x="337" y="80" font-size="12">STRONGHOLD_2 (3 seeds, 3 locations)</text>
+<circle cx="329.2" cy="270.5" r="6" fill="#d97706" stroke="#fff" stroke-width="1"><title>STRONGHOLD_2 (-1388, 612); matching seeds: -1898003103193230183</title></circle>
+<circle cx="268.1" cy="375.6" r="6" fill="#d97706" stroke="#fff" stroke-width="1"><title>STRONGHOLD_2 (-1964, -380); matching seeds: -6733228792893072044</title></circle>
+<circle cx="383.4" cy="546.9" r="6" fill="#d97706" stroke="#fff" stroke-width="1"><title>STRONGHOLD_2 (-876, -1996); matching seeds: 3520847535383755537</title></circle>
+<circle cx="560" cy="76" r="6" fill="#16a34a"/><text x="572" y="80" font-size="12">STRONGHOLD_3 (3 seeds, 3 locations)</text>
+<circle cx="486.9" cy="540.1" r="6" fill="#16a34a" stroke="#fff" stroke-width="1"><title>STRONGHOLD_3 (100, -1932); matching seeds: -1898003103193230183</title></circle>
+<circle cx="566.6" cy="448.5" r="6" fill="#16a34a" stroke="#fff" stroke-width="1"><title>STRONGHOLD_3 (852, -1068); matching seeds: -6733228792893072044</title></circle>
+<circle cx="681.9" cy="295.9" r="6" fill="#16a34a" stroke="#fff" stroke-width="1"><title>STRONGHOLD_3 (1940, 372); matching seeds: 3520847535383755537</title></circle>
 </svg>

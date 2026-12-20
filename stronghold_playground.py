@@ -668,6 +668,26 @@ def _is_stronghold_biome(biome: int) -> bool:
     }
 
 
+def _advance_stronghold_iterator(iterator: StrongholdIterator) -> None:
+    iterator.ring_index += 1
+    iterator.angle += 2.0 * math.pi / iterator.ring_max
+    if iterator.ring_index == iterator.ring_max:
+        iterator.ring_number += 1
+        iterator.ring_index = 0
+        iterator.ring_max += 2 * iterator.ring_max // (iterator.ring_number + 1)
+        iterator.ring_max = min(iterator.ring_max, 128 - iterator.index)
+        iterator.angle += iterator.rng.next_double() * 2.0 * math.pi
+
+    iterator.distance = 4.0 * 32.0 + 6.0 * iterator.ring_number * 32.0 + (
+        iterator.rng.next_double() - 0.5
+    ) * 32.0 * 2.5
+    iterator.approximate = (
+        _round_away(math.cos(iterator.angle) * iterator.distance) * 16 + 8,
+        _round_away(math.sin(iterator.angle) * iterator.distance) * 16 + 8,
+    )
+    iterator.index += 1
+
+
 def next_stronghold(iterator: StrongholdIterator,
                     generator: BiomeGenerator) -> tuple[int, int]:
     x, z = iterator.approximate
@@ -688,23 +708,7 @@ def next_stronghold(iterator: StrongholdIterator,
     x, z = selected
     position = ((x & ~15) + 4, (z & ~15) + 4)
 
-    iterator.ring_index += 1
-    iterator.angle += 2.0 * math.pi / iterator.ring_max
-    if iterator.ring_index == iterator.ring_max:
-        iterator.ring_number += 1
-        iterator.ring_index = 0
-        iterator.ring_max += 2 * iterator.ring_max // (iterator.ring_number + 1)
-        iterator.ring_max = min(iterator.ring_max, 128 - iterator.index)
-        iterator.angle += iterator.rng.next_double() * 2.0 * math.pi
-
-    iterator.distance = 4.0 * 32.0 + 6.0 * iterator.ring_number * 32.0 + (
-        iterator.rng.next_double() - 0.5
-    ) * 32.0 * 2.5
-    iterator.approximate = (
-        _round_away(math.cos(iterator.angle) * iterator.distance) * 16 + 8,
-        _round_away(math.sin(iterator.angle) * iterator.distance) * 16 + 8,
-    )
-    iterator.index += 1
+    _advance_stronghold_iterator(iterator)
     return position
 
 
@@ -715,6 +719,21 @@ def generate_strongholds(seed: int, count: int = 19) -> list[tuple[int, int]]:
     generator = BiomeGenerator(seed)
     iterator, _ = init_first_stronghold(seed)
     return [next_stronghold(iterator, generator) for _ in range(count)]
+
+
+def generate_strongholds_without_biome_check(
+    seed: int, count: int = 19
+) -> list[tuple[int, int]]:
+    """Return candidate positions before the nearby-biome search is applied."""
+    if count < 0 or count > 128:
+        raise ValueError("count must be between 0 and 128")
+    iterator, _ = init_first_stronghold(seed)
+    positions = []
+    for _ in range(count):
+        x, z = iterator.approximate
+        positions.append(((x & ~15) + 4, (z & ~15) + 4))
+        _advance_stronghold_iterator(iterator)
+    return positions
 
 
 def main() -> None:

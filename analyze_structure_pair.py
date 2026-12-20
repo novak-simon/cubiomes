@@ -7,10 +7,13 @@ import math
 from pathlib import Path
 import sqlite3
 
+from stronghold_playground import generate_strongholds_without_biome_check
+
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_DATABASE = ROOT / "worldgen.db"
 DEFAULT_GRAPH = ROOT / "matching_strongholds.svg"
+DEFAULT_UNFILTERED_GRAPH = ROOT / "matching_strongholds_without_biome_check.svg"
 STRONGHOLD_COLORS = {
     "STRONGHOLD_1": "#2563eb",
     "STRONGHOLD_2": "#d97706",
@@ -104,7 +107,9 @@ def get_first_ring_strongholds(connection, seed):
     }
 
 
-def save_stronghold_graph(seed, bastion, fortress, strongholds_by_seed, output_path):
+def save_stronghold_graph(
+    seed, bastion, fortress, strongholds_by_seed, output_path, title
+):
     grouped_points = {structure_type: {} for structure_type in STRONGHOLD_COLORS}
     for matching_seed, strongholds in strongholds_by_seed.items():
         for structure_type, coordinates in strongholds.items():
@@ -140,7 +145,7 @@ def save_stronghold_graph(seed, bastion, fortress, strongholds_by_seed, output_p
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
         '<style>text{font-family:Arial,sans-serif;fill:#222}.grid{stroke:#ddd;stroke-width:1}.axis{stroke:#555;stroke-width:1}</style>',
-        f'<text x="{width / 2}" y="28" text-anchor="middle" font-size="18">First-ring strongholds for matching seeds</text>',
+        f'<text x="{width / 2}" y="28" text-anchor="middle" font-size="18">{escape(title)}</text>',
         f'<text x="{width / 2}" y="52" text-anchor="middle" font-size="12">Sample seed {escape(str(seed))}; bastion {bastion}; fortress {fortress}</text>',
     ]
 
@@ -209,6 +214,12 @@ def main():
         default=DEFAULT_GRAPH,
         help=f"SVG graph output path (default: {DEFAULT_GRAPH})",
     )
+    parser.add_argument(
+        "--unfiltered-graph",
+        type=Path,
+        default=DEFAULT_UNFILTERED_GRAPH,
+        help=f"Pre-biome-check SVG graph output path (default: {DEFAULT_UNFILTERED_GRAPH})",
+    )
     args = parser.parse_args()
 
     with closing(sqlite3.connect(args.database)) as connection:
@@ -218,6 +229,16 @@ def main():
             matching_seed: get_first_ring_strongholds(connection, matching_seed)
             for matching_seed in matches
         }
+    unfiltered_strongholds_by_seed = {
+        matching_seed: {
+            f"STRONGHOLD_{index}": position
+            for index, position in enumerate(
+                generate_strongholds_without_biome_check(int(matching_seed), 3),
+                1,
+            )
+        }
+        for matching_seed in matches
+    }
     if not matches:
         raise ValueError("No seeds match the selected bastion and fortress coordinates.")
 
@@ -241,7 +262,22 @@ def main():
             for structure_type, coordinates in strongholds.items()
         )
         print(f"{matching_seed}: first-ring strongholds {locations}")
-    save_stronghold_graph(seed, bastion, fortress, strongholds_by_seed, args.graph)
+    save_stronghold_graph(
+        seed,
+        bastion,
+        fortress,
+        strongholds_by_seed,
+        args.graph,
+        "Biome-checked first-ring strongholds for matching seeds",
+    )
+    save_stronghold_graph(
+        seed,
+        bastion,
+        fortress,
+        unfiltered_strongholds_by_seed,
+        args.unfiltered_graph,
+        "First-ring stronghold candidates before biome check",
+    )
 
 
 if __name__ == "__main__":
